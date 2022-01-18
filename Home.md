@@ -129,8 +129,7 @@ board = arancinopico
 framework = arduino
 platform_packages =
     smartmeio/framework-arduino-rp2040-arancino@http://download.smartme.io/artifactory/framework-arduino-rp2040-arancino/1.0.0/framework-arduino-rp2040-arancino-1.0.0.tar.bz2
-	maxgerhardt/toolchain-pico@https://github.com/earlephilhower/pico-quick-toolchain/releases/download/1.3.1-a/x86_64-linux-gnu.arm-none-eabi-7855b0c.210706.tar.gz
-	platformio/tool-rp2040tools@https://github.com/arduino/rp2040tools/releases/download/1.0.5-rc1/rp2040tools-1.0.5-rc1-linux_amd64.tar.bz2
+    maxgerhardt/toolchain-pico@https://github.com/earlephilhower/pico-quick-toolchain/releases/download/1.3.1-a/x86_64-linux-gnu.arm-none-eabi-7855b0c.210706.tar.gz
 ```
 
 l'utente potrá quindi modificare a proprio piacimento i valori su questa base e poi lanciare la build del firmware, da riga di comando o da VSCode stesso selezionando l'ambiente di build.
